@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://deom7qykpe5nk"]
+
+[ext_resource type="Script" uid="uid://stqf05yulekr" path="res://scripts/brain.gd" id="1_42xjx"]
+
+[node name="brain" type="Node"]
+script = ExtResource("1_42xjx")
+inputs = [4.0, 3.0, 5, 9.0]
+numHiddenLayers = 2
+learningRate = 0.09
+
+[node name="Camera2D" type="Camera2D" parent="."]
